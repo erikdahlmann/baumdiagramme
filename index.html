@@ -181,8 +181,8 @@
 
   <header class="hero">
     <span class="badge">Mathematik LK · Q1 → Q2</span>
-    <h1>Stochastik-Wiederholung 🎲</h1>
-    <p>Pfadregel · Summenregel · Ergebnis vs. Ereignis. Jedes Thema mit 5 Aufgaben in steigender Schwierigkeit, sofortiger Überprüfung und ausführlichem Lösungsweg – plus ein interaktives Labor zum Experimentieren.</p>
+    <h1>Stochastik-Wiederholung</h1>
+    <p>Pfadregel · Summenregel · Ergebnis vs. Ereignis. Jedes Thema mit 5 Aufgaben in steigender Schwierigkeit, sofortiger Überprüfung und ausführlichem Lösungsweg. Dazu gibt es ein interaktives Labor zum Experimentieren.</p>
     <div class="legend">
       <span><b>Schwierigkeit:</b> ★☆☆☆☆ leicht → ★★★★★ Abi-Niveau</span>
       <span><b>Eingabe:</b> Brüche wie <span class="kbd">3/8</span> oder Dezimal <span class="kbd">0,375</span></span>
@@ -194,7 +194,7 @@
   <!-- ============ PFADREGEL ============ -->
   <section class="panel" data-tab="pfad">
     <div class="intro">
-      <h3>🌿 Pfadregel (Produktregel)</h3>
+      <h3>Pfadregel (Produktregel)</h3>
       Die Wahrscheinlichkeit eines <b>Ergebnisses</b> (ein vollständiger Pfad im Baumdiagramm) ist das <b>Produkt</b> der Wahrscheinlichkeiten entlang des Pfades.<br>
       Beispiel: <span class="q">P(0,&nbsp;1,&nbsp;1) = </span><span class="frac"><span class="num">1</span><span class="den">5</span></span>·<span class="frac"><span class="num">4</span><span class="den">5</span></span>·<span class="frac"><span class="num">4</span><span class="den">5</span></span> = <span class="frac"><span class="num">16</span><span class="den">125</span></span>.
       <div class="progwrap"><span id="prog-pfad-txt">0 / 5</span><span class="progbar"><i id="prog-pfad"></i></span></div>
@@ -205,7 +205,7 @@
   <!-- ============ SUMMENREGEL ============ -->
   <section class="panel" data-tab="summe">
     <div class="intro">
-      <h3>➕ Summenregel</h3>
+      <h3>Summenregel</h3>
       Ein <b>Ereignis</b> besteht aus mehreren Ergebnissen. Seine Wahrscheinlichkeit ist die <b>Summe</b> der Wahrscheinlichkeiten aller dazugehörigen Pfade (Ergebnisse).<br>
       Tipp: Bei „mindestens“ / „höchstens“ lohnt oft das <b>Gegenereignis</b>: P(E) = 1 − P(Ē).
       <div class="progwrap"><span id="prog-summe-txt">0 / 5</span><span class="progbar"><i id="prog-summe"></i></span></div>
@@ -216,7 +216,7 @@
   <!-- ============ ERGEBNIS / EREIGNIS ============ -->
   <section class="panel" data-tab="begriff">
     <div class="intro">
-      <h3>🎯 Ergebnis vs. Ereignis – sauber aufschreiben</h3>
+      <h3>Ergebnis vs. Ereignis sauber aufschreiben</h3>
       <b>Ergebnis</b> = ein einzelner Ausgang des Zufallsexperiments (ein Element von S).<br>
       <b>Ergebnismenge S</b> = Menge <i>aller</i> möglichen Ergebnisse.<br>
       <b>Ereignis E</b> = eine <i>Teilmenge</i> von S (kann ein, mehrere oder kein Ergebnis enthalten). Schreibweise immer als <b>Menge</b>: E = { … }.
@@ -228,13 +228,13 @@
   <!-- ============ LABOR ============ -->
   <section class="panel" data-tab="labor">
     <div class="intro">
-      <h3>🔬 Stochastik-Labor</h3>
+      <h3>Stochastik-Labor</h3>
       Experimentiere mit echtem Zufall. Beobachte, wie sich relative Häufigkeiten den theoretischen Wahrscheinlichkeiten annähern (Gesetz der großen Zahlen) und spiel mit einem interaktiven Baumdiagramm.
     </div>
 
     <!-- Würfel -->
     <div class="lab">
-      <h3>🎲 Würfel-Simulator <span class="pill">relative Häufigkeit ≈ 1/6</span></h3>
+      <h3>Würfel-Simulator <span class="pill">relative Häufigkeit ≈ 1/6</span></h3>
       <p class="sub">Wirf den Würfel oft und vergleiche die Verteilung mit dem theoretischen Wert <span class="frac"><span class="num">1</span><span class="den">6</span></span> ≈ 16,67 %.</p>
       <div class="ctrls">
         <span class="dice3d" id="dieFace">🎲</span>
@@ -250,7 +250,7 @@
 
     <!-- LLN -->
     <div class="lab">
-      <h3>📈 Gesetz der großen Zahlen <span class="pill">Münzwurf</span></h3>
+      <h3>Gesetz der großen Zahlen <span class="pill">Münzwurf</span></h3>
       <p class="sub">Relative Häufigkeit für „Kopf“ pendelt sich bei mehr Würfen um <b>0,5</b> ein.</p>
       <div class="ctrls">
         <button class="btn primary" onclick="flip(1)">+1 Wurf</button>
@@ -266,7 +266,7 @@
 
     <!-- Interactive tree -->
     <div class="lab">
-      <h3>🌳 Interaktives Baumdiagramm <span class="pill">Pfad- &amp; Summenregel live</span></h3>
+      <h3>Interaktives Baumdiagramm <span class="pill">Pfad- &amp; Summenregel live</span></h3>
       <p class="sub">Zweistufiges Experiment. Stelle die Wahrscheinlichkeiten ein und sieh, wie sich die Pfadprodukte und P(B) verändern.</p>
       <div class="sliderRow">P(A) erste Stufe <input type="range" id="sA" min="0" max="100" value="40" oninput="drawTree()"><b id="sAv">0,40</b></div>
       <div class="sliderRow">P(B | A) <input type="range" id="sBA" min="0" max="100" value="70" oninput="drawTree()"><b id="sBAv">0,70</b></div>
@@ -278,7 +278,7 @@
   </section>
 
   <footer>
-    Selbstständige Lerndatei · funktioniert offline · viel Erfolg beim Wiederholen! 💪
+    Selbstständige Lerndatei · funktioniert offline · viel Erfolg beim Wiederholen!
   </footer>
 </div>
 
@@ -323,7 +323,7 @@ const DATA = {
         <b>Achtung:</b> Beim Ziehen ohne Zurücklegen ändert sich der Nenner von 8 auf 7!`},
 
   {d:4,ctx:"Heilpraktiker-Beispiel: Bei 3 unabhängigen Patienten stimmt die Diagnose jeweils mit Wahrscheinlichkeit 4/5 (im Baum mit 1 notiert) und ist mit Wahrscheinlichkeit 1/5 falsch (mit 0 notiert). Ein Ergebnis ist ein Tripel wie (0, 1, 1).",
-   q:`Berechne die Wahrscheinlichkeit des Ergebnisses (0, 1, 1) – die erste Diagnose ist falsch, die zweite und dritte stimmen.`,
+   q:`Berechne die Wahrscheinlichkeit des Ergebnisses (0, 1, 1): Die erste Diagnose ist falsch, die zweite und dritte stimmen.`,
    type:"frac", ans:[{label:"P(0, 1, 1) =",v:16/125,sol:"16/125"}],
    sol:`Es gilt P(0)=${F(1,5)} und P(1)=${F(4,5)}.<br>
         Pfadregel entlang des Pfades 0 → 1 → 1:<br>
@@ -334,12 +334,12 @@ const DATA = {
    type:"frac", ans:[{label:"P(G, R, G) =",v:12/125,sol:"12/125 = 0,096"}],
    sol:`Als Brüche: 0,4=${F(2,5)} und 0,6=${F(3,5)}.<br>
         Pfadregel: P(G, R, G)=0,4·0,6·0,4 = ${F(2,5)}·${F(3,5)}·${F(2,5)} = ${F(12,125)} = 0,096.<br>
-        Die Reihenfolge legt fest, welche Faktoren multipliziert werden – jeder Pfad ist ein eigenes Ergebnis.`},
+        Die Reihenfolge legt fest, welche Faktoren multipliziert werden. Jeder Pfad ist ein eigenes Ergebnis.`},
  ],
 
  summe:[
   {d:1,ctx:"Zwei faire Münzen werden geworfen. Die Ergebnismenge ist S = {KK, KZ, ZK, ZZ}, jedes Ergebnis hat die Wahrscheinlichkeit 1/4.",
-   q:`Bestimme die Wahrscheinlichkeit des Ereignisses E: „<b>genau einmal</b> Kopf“ – addiere dazu die Wahrscheinlichkeiten aller passenden Ergebnisse.`,
+   q:`Bestimme die Wahrscheinlichkeit des Ereignisses E: „<b>genau einmal</b> Kopf“. Addiere dazu die Wahrscheinlichkeiten aller passenden Ergebnisse.`,
    type:"frac", ans:[{label:"P(E) =",v:0.5,sol:"1/2"}],
    sol:`Zu E gehören die Ergebnisse mit genau einem K: E={KZ, ZK}. Jedes hat ${F(1,4)}.<br>
         Summenregel: P(E)=${F(1,4)}+${F(1,4)}=${F(2,4)}=${F(1,2)}=0,5.`},
@@ -391,7 +391,7 @@ const DATA = {
    sol:`„Mindestens einmal Kopf“ umfasst alle Ergebnisse mit wenigstens einem K: E={KK, KZ, ZK}. Nur ZZ (kein Kopf) gehört nicht dazu.`},
 
   {d:3,ctx:"In einem Strumpf liegen 6 rote (r) und 4 grüne (g) Kugeln. Es wird zweimal <b>mit</b> Zurücklegen gezogen und die Farbe notiert. Die Ergebnismenge ist S = {rr, rg, gr, gg}.",
-   q:`Gib das Ereignis E: „<b>mindestens eine grüne</b> Kugel“ als Menge an – markiere alle dazugehörigen Ergebnisse.`,
+   q:`Gib das Ereignis E: „<b>mindestens eine grüne</b> Kugel“ als Menge an. Markiere alle dazugehörigen Ergebnisse.`,
    type:"multi",
    options:[{t:`rr`},{t:`rg`,correct:true},{t:`gr`,correct:true},{t:`gg`,correct:true}],
    sol:`E = {rg, gr, gg}. Das Gegenereignis wäre Ē = {rr} („keine grüne“). Beachte: rg und gr sind verschiedene Ergebnisse, weil die Reihenfolge der Züge mitgezählt wird.`},
@@ -405,7 +405,7 @@ const DATA = {
     {t:`„Mindestens eine Diagnose stimmt.“`},
     {t:`„Keine Diagnose stimmt.“`},
    ],
-   sol:`E enthält die Tripel mit <b>null oder genau einer</b> „1“ – also „höchstens eine Diagnose stimmt“. (0,0,0) = keine stimmt, die übrigen drei Tripel = je genau eine stimmt.`},
+   sol:`E enthält die Tripel mit <b>null oder genau einer</b> „1“, also „höchstens eine Diagnose stimmt“. (0,0,0) = keine stimmt, die übrigen drei Tripel = je genau eine stimmt.`},
 
   {d:5,ctx:"Hier geht es um grundlegende Begriffe der Stochastik: Ergebnismenge S, Ereignis als Teilmenge von S, das sichere Ereignis (S selbst, P=1), das unmögliche Ereignis (die leere Menge, P=0) sowie die Frage, was eine konkrete Versuchsreihe über die Fairness eines Geräts aussagt. Beurteile dazu die folgenden fünf Aussagen.",
    q:`Markiere alle Aussagen, die <b>wahr</b> sind.`,
@@ -418,11 +418,11 @@ const DATA = {
     {t:`Wenn man fünfmal nacheinander eine 6 würfelt, ist der Würfel sicher gezinkt.`},
    ],
    sol:`<b>Wahr:</b> b, c, d.<br>
-        a) <b>falsch</b> – z. B. ein Glücksrad mit 7 gleichen Sektoren liefert 7 gleich wahrscheinliche Ergebnisse.<br>
-        b) <b>wahr</b> – beide Formulierungen beschreiben dasselbe Ereignis {WZ, ZW}.<br>
-        c) <b>wahr</b> – S ist das sichere Ereignis, P(S)=1.<br>
-        d) <b>wahr</b> – ∅ ist das unmögliche Ereignis, P(∅)=0.<br>
-        e) <b>falsch</b> – auch mit fairem Würfel möglich: (1/6)⁵ ≈ 0,013 % – selten, aber nicht unmöglich.`},
+        a) <b>falsch</b>: z. B. ein Glücksrad mit 7 gleichen Sektoren liefert 7 gleich wahrscheinliche Ergebnisse.<br>
+        b) <b>wahr</b>: beide Formulierungen beschreiben dasselbe Ereignis {WZ, ZW}.<br>
+        c) <b>wahr</b>: S ist das sichere Ereignis, P(S)=1.<br>
+        d) <b>wahr</b>: ∅ ist das unmögliche Ereignis, P(∅)=0.<br>
+        e) <b>falsch</b>: auch mit fairem Würfel möglich: (1/6)⁵ ≈ 0,013 %. Selten, aber nicht unmöglich.`},
  ],
 };
 
@@ -443,7 +443,7 @@ function buildExercises(topic){
       ex.ans.forEach((a,j)=>{
         inner+=`<div class="field"><label>${a.label}</label><input type="text" data-i="${j}" placeholder="" aria-label="${a.label.replace(/<[^>]*>/g,'')}"></div>`;
       });
-      inner+=`</div><div class="inputhint">Eingabe als Bruch (z. B. 3/8) oder als Dezimalzahl (z. B. 0,375) – nicht gekürzte Brüche werden auch akzeptiert.</div>`;
+      inner+=`</div><div class="inputhint">Eingabe als Bruch (z. B. 3/8) oder als Dezimalzahl (z. B. 0,375). Nicht gekürzte Brüche werden auch akzeptiert.</div>`;
     } else {
       const cls=ex.type==='mc'?'radio':'';
       inner+=`<div class="opts">`;
@@ -494,7 +494,7 @@ function buildExercises(topic){
         ok=ex.options.every((o,j)=>(!!o.correct)===chosen.has(j));
       }
       fb.className='feedback show '+(ok?'ok':'no');
-      fb.innerHTML= ok ? '✅ <b>Richtig!</b> Sauber gelöst.' : '❌ <b>Noch nicht.</b> Prüfe deine Rechnung oder schau dir den Lösungsweg an.';
+      fb.innerHTML= ok ? '✓ <b>Richtig.</b>' : '✗ <b>Noch nicht.</b> Prüfe deine Rechnung oder schau dir den Lösungsweg an.';
       if(ok){solved[topic].add(i);updateProgress(topic);}
     });
 
